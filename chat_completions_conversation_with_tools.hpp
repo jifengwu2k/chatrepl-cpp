@@ -31,10 +31,6 @@
 
 namespace chat_completions {
 
-static_assert(CHAR_BIT == 8 && sizeof(short) == 2 && sizeof(int) == 4
-              && sizeof(wchar_t) == 4 && sizeof(float) == 4
-              && sizeof(long) == 8 && sizeof(double) == 8, "Unsupported POSIX data model");
-
 using Json = nlohmann::json;
 
 template <std::size_t Size>
